@@ -42,12 +42,12 @@ Every number represents a note.
 
 ### Nothing
 
-`0`: Zero represents there's nothing in that beat.
+- `0`: Zero represents there's nothing in that beat.
 
 ### Singles
 
 Singles are notes that only needs to be pressed once:
 
-`1`: left single
-`2`: top single
-`3`: right single
+- `1`: left single
+- `2`: top single
+- `3`: right single
